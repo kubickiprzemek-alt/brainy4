@@ -1,0 +1,1 @@
+{"name": "Brainy 4 – Fiszki i quiz", "short_name": "Brainy 4", "start_url": "./", "scope": "./", "display": "standalone", "background_color": "#eef3fb", "theme_color": "#1d4ed8", "icons": [{"src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable"}, {"src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable"}]}

@@ -1,0 +1,1682 @@
+[
+  {
+    "id": 1,
+    "en": "mother",
+    "pl": "mama",
+    "category": 0
+  },
+  {
+    "id": 2,
+    "en": "father",
+    "pl": "tata",
+    "category": 0
+  },
+  {
+    "id": 3,
+    "en": "sister",
+    "pl": "siostra",
+    "category": 0
+  },
+  {
+    "id": 4,
+    "en": "brother",
+    "pl": "brat",
+    "category": 0
+  },
+  {
+    "id": 5,
+    "en": "grandmother",
+    "pl": "babcia",
+    "category": 0
+  },
+  {
+    "id": 6,
+    "en": "grandfather",
+    "pl": "dziadek",
+    "category": 0
+  },
+  {
+    "id": 7,
+    "en": "aunt",
+    "pl": "ciocia",
+    "category": 0
+  },
+  {
+    "id": 8,
+    "en": "uncle",
+    "pl": "wujek",
+    "category": 0
+  },
+  {
+    "id": 9,
+    "en": "cousin",
+    "pl": "kuzyn",
+    "category": 0
+  },
+  {
+    "id": 10,
+    "en": "baby",
+    "pl": "niemowlę",
+    "category": 0
+  },
+  {
+    "id": 11,
+    "en": "family",
+    "pl": "rodzina",
+    "category": 0
+  },
+  {
+    "id": 12,
+    "en": "child",
+    "pl": "dziecko",
+    "category": 0
+  },
+  {
+    "id": 13,
+    "en": "parent",
+    "pl": "rodzic",
+    "category": 0
+  },
+  {
+    "id": 14,
+    "en": "friend",
+    "pl": "przyjaciel",
+    "category": 0
+  },
+  {
+    "id": 15,
+    "en": "best friend",
+    "pl": "najlepszy przyjaciel",
+    "category": 0
+  },
+  {
+    "id": 16,
+    "en": "classmate",
+    "pl": "kolega z klasy",
+    "category": 0
+  },
+  {
+    "id": 17,
+    "en": "neighbour",
+    "pl": "sąsiad",
+    "category": 0
+  },
+  {
+    "id": 18,
+    "en": "boy",
+    "pl": "chłopiec",
+    "category": 0
+  },
+  {
+    "id": 19,
+    "en": "girl",
+    "pl": "dziewczynka",
+    "category": 0
+  },
+  {
+    "id": 20,
+    "en": "man",
+    "pl": "mężczyzna",
+    "category": 0
+  },
+  {
+    "id": 21,
+    "en": "woman",
+    "pl": "kobieta",
+    "category": 0
+  },
+  {
+    "id": 22,
+    "en": "person",
+    "pl": "osoba",
+    "category": 0
+  },
+  {
+    "id": 23,
+    "en": "people",
+    "pl": "ludzie",
+    "category": 0
+  },
+  {
+    "id": 24,
+    "en": "son",
+    "pl": "syn",
+    "category": 0
+  },
+  {
+    "id": 25,
+    "en": "daughter",
+    "pl": "córka",
+    "category": 0
+  },
+  {
+    "id": 26,
+    "en": "birthday",
+    "pl": "urodziny",
+    "category": 0
+  },
+  {
+    "id": 27,
+    "en": "name",
+    "pl": "imię",
+    "category": 0
+  },
+  {
+    "id": 28,
+    "en": "age",
+    "pl": "wiek",
+    "category": 0
+  },
+  {
+    "id": 29,
+    "en": "teacher",
+    "pl": "nauczyciel",
+    "category": 0
+  },
+  {
+    "id": 30,
+    "en": "pupil",
+    "pl": "uczeń",
+    "category": 0
+  },
+  {
+    "id": 31,
+    "en": "parents",
+    "pl": "rodzice",
+    "category": 0
+  },
+  {
+    "id": 32,
+    "en": "grandparents",
+    "pl": "dziadkowie",
+    "category": 0
+  },
+  {
+    "id": 33,
+    "en": "twin",
+    "pl": "bliźniak",
+    "category": 0
+  },
+  {
+    "id": 34,
+    "en": "pet",
+    "pl": "zwierzątko domowe",
+    "category": 0
+  },
+  {
+    "id": 35,
+    "en": "friendship",
+    "pl": "przyjaźń",
+    "category": 0
+  },
+  {
+    "id": 36,
+    "en": "school",
+    "pl": "szkoła",
+    "category": 1
+  },
+  {
+    "id": 37,
+    "en": "classroom",
+    "pl": "sala lekcyjna",
+    "category": 1
+  },
+  {
+    "id": 38,
+    "en": "book",
+    "pl": "książka",
+    "category": 1
+  },
+  {
+    "id": 39,
+    "en": "notebook",
+    "pl": "zeszyt",
+    "category": 1
+  },
+  {
+    "id": 40,
+    "en": "pen",
+    "pl": "długopis",
+    "category": 1
+  },
+  {
+    "id": 41,
+    "en": "pencil",
+    "pl": "ołówek",
+    "category": 1
+  },
+  {
+    "id": 42,
+    "en": "rubber",
+    "pl": "gumka",
+    "category": 1
+  },
+  {
+    "id": 43,
+    "en": "ruler",
+    "pl": "linijka",
+    "category": 1
+  },
+  {
+    "id": 44,
+    "en": "desk",
+    "pl": "ławka",
+    "category": 1
+  },
+  {
+    "id": 45,
+    "en": "chair",
+    "pl": "krzesło",
+    "category": 1
+  },
+  {
+    "id": 46,
+    "en": "board",
+    "pl": "tablica",
+    "category": 1
+  },
+  {
+    "id": 47,
+    "en": "bag",
+    "pl": "torba",
+    "category": 1
+  },
+  {
+    "id": 48,
+    "en": "backpack",
+    "pl": "plecak",
+    "category": 1
+  },
+  {
+    "id": 49,
+    "en": "lesson",
+    "pl": "lekcja",
+    "category": 1
+  },
+  {
+    "id": 50,
+    "en": "homework",
+    "pl": "praca domowa",
+    "category": 1
+  },
+  {
+    "id": 51,
+    "en": "question",
+    "pl": "pytanie",
+    "category": 1
+  },
+  {
+    "id": 52,
+    "en": "answer",
+    "pl": "odpowiedź",
+    "category": 1
+  },
+  {
+    "id": 53,
+    "en": "read",
+    "pl": "czytać",
+    "category": 1
+  },
+  {
+    "id": 54,
+    "en": "write",
+    "pl": "pisać",
+    "category": 1
+  },
+  {
+    "id": 55,
+    "en": "draw",
+    "pl": "rysować",
+    "category": 1
+  },
+  {
+    "id": 56,
+    "en": "spell",
+    "pl": "literować",
+    "category": 1
+  },
+  {
+    "id": 57,
+    "en": "listen",
+    "pl": "słuchać",
+    "category": 1
+  },
+  {
+    "id": 58,
+    "en": "speak",
+    "pl": "mówić",
+    "category": 1
+  },
+  {
+    "id": 59,
+    "en": "learn",
+    "pl": "uczyć się",
+    "category": 1
+  },
+  {
+    "id": 60,
+    "en": "study",
+    "pl": "uczyć się",
+    "category": 1
+  },
+  {
+    "id": 61,
+    "en": "test",
+    "pl": "test",
+    "category": 1
+  },
+  {
+    "id": 62,
+    "en": "exam",
+    "pl": "egzamin",
+    "category": 1
+  },
+  {
+    "id": 63,
+    "en": "project",
+    "pl": "projekt",
+    "category": 1
+  },
+  {
+    "id": 64,
+    "en": "computer",
+    "pl": "komputer",
+    "category": 1
+  },
+  {
+    "id": 65,
+    "en": "tablet",
+    "pl": "tablet",
+    "category": 1
+  },
+  {
+    "id": 66,
+    "en": "dictionary",
+    "pl": "słownik",
+    "category": 1
+  },
+  {
+    "id": 67,
+    "en": "page",
+    "pl": "strona",
+    "category": 1
+  },
+  {
+    "id": 68,
+    "en": "exercise",
+    "pl": "ćwiczenie",
+    "category": 1
+  },
+  {
+    "id": 69,
+    "en": "subject",
+    "pl": "przedmiot",
+    "category": 1
+  },
+  {
+    "id": 70,
+    "en": "break",
+    "pl": "przerwa",
+    "category": 1
+  },
+  {
+    "id": 71,
+    "en": "funny",
+    "pl": "zabawny",
+    "category": 2
+  },
+  {
+    "id": 72,
+    "en": "friendly",
+    "pl": "przyjazny",
+    "category": 2
+  },
+  {
+    "id": 73,
+    "en": "sporty",
+    "pl": "wysportowany",
+    "category": 2
+  },
+  {
+    "id": 74,
+    "en": "kind",
+    "pl": "miły",
+    "category": 2
+  },
+  {
+    "id": 75,
+    "en": "clever",
+    "pl": "bystry",
+    "category": 2
+  },
+  {
+    "id": 76,
+    "en": "quiet",
+    "pl": "cichy",
+    "category": 2
+  },
+  {
+    "id": 77,
+    "en": "shy",
+    "pl": "nieśmiały",
+    "category": 2
+  },
+  {
+    "id": 78,
+    "en": "helpful",
+    "pl": "pomocny",
+    "category": 2
+  },
+  {
+    "id": 79,
+    "en": "happy",
+    "pl": "szczęśliwy",
+    "category": 2
+  },
+  {
+    "id": 80,
+    "en": "sad",
+    "pl": "smutny",
+    "category": 2
+  },
+  {
+    "id": 81,
+    "en": "angry",
+    "pl": "zły",
+    "category": 2
+  },
+  {
+    "id": 82,
+    "en": "nice",
+    "pl": "sympatyczny",
+    "category": 2
+  },
+  {
+    "id": 83,
+    "en": "brave",
+    "pl": "odważny",
+    "category": 2
+  },
+  {
+    "id": 84,
+    "en": "strong",
+    "pl": "silny",
+    "category": 2
+  },
+  {
+    "id": 85,
+    "en": "weak",
+    "pl": "słaby",
+    "category": 2
+  },
+  {
+    "id": 86,
+    "en": "polite",
+    "pl": "uprzejmy",
+    "category": 2
+  },
+  {
+    "id": 87,
+    "en": "honest",
+    "pl": "uczciwy",
+    "category": 2
+  },
+  {
+    "id": 88,
+    "en": "busy",
+    "pl": "zajęty",
+    "category": 2
+  },
+  {
+    "id": 89,
+    "en": "lazy",
+    "pl": "leniwy",
+    "category": 2
+  },
+  {
+    "id": 90,
+    "en": "calm",
+    "pl": "spokojny",
+    "category": 2
+  },
+  {
+    "id": 91,
+    "en": "good",
+    "pl": "dobry",
+    "category": 2
+  },
+  {
+    "id": 92,
+    "en": "bad",
+    "pl": "zły",
+    "category": 2
+  },
+  {
+    "id": 93,
+    "en": "young",
+    "pl": "młody",
+    "category": 2
+  },
+  {
+    "id": 94,
+    "en": "old",
+    "pl": "stary",
+    "category": 2
+  },
+  {
+    "id": 95,
+    "en": "tall",
+    "pl": "wysoki",
+    "category": 2
+  },
+  {
+    "id": 96,
+    "en": "short",
+    "pl": "niski",
+    "category": 2
+  },
+  {
+    "id": 97,
+    "en": "fast",
+    "pl": "szybki",
+    "category": 2
+  },
+  {
+    "id": 98,
+    "en": "slow",
+    "pl": "wolny",
+    "category": 2
+  },
+  {
+    "id": 99,
+    "en": "loud",
+    "pl": "głośny",
+    "category": 2
+  },
+  {
+    "id": 100,
+    "en": "smart",
+    "pl": "inteligentny",
+    "category": 2
+  },
+  {
+    "id": 101,
+    "en": "beautiful",
+    "pl": "piękny",
+    "category": 2
+  },
+  {
+    "id": 102,
+    "en": "handsome",
+    "pl": "przystojny",
+    "category": 2
+  },
+  {
+    "id": 103,
+    "en": "curly hair",
+    "pl": "kręcone włosy",
+    "category": 2
+  },
+  {
+    "id": 104,
+    "en": "straight hair",
+    "pl": "proste włosy",
+    "category": 2
+  },
+  {
+    "id": 105,
+    "en": "glasses",
+    "pl": "okulary",
+    "category": 2
+  },
+  {
+    "id": 106,
+    "en": "house",
+    "pl": "dom",
+    "category": 3
+  },
+  {
+    "id": 107,
+    "en": "flat",
+    "pl": "mieszkanie",
+    "category": 3
+  },
+  {
+    "id": 108,
+    "en": "room",
+    "pl": "pokój",
+    "category": 3
+  },
+  {
+    "id": 109,
+    "en": "bedroom",
+    "pl": "sypialnia",
+    "category": 3
+  },
+  {
+    "id": 110,
+    "en": "bathroom",
+    "pl": "łazienka",
+    "category": 3
+  },
+  {
+    "id": 111,
+    "en": "kitchen",
+    "pl": "kuchnia",
+    "category": 3
+  },
+  {
+    "id": 112,
+    "en": "living room",
+    "pl": "salon",
+    "category": 3
+  },
+  {
+    "id": 113,
+    "en": "garden",
+    "pl": "ogród",
+    "category": 3
+  },
+  {
+    "id": 114,
+    "en": "door",
+    "pl": "drzwi",
+    "category": 3
+  },
+  {
+    "id": 115,
+    "en": "window",
+    "pl": "okno",
+    "category": 3
+  },
+  {
+    "id": 116,
+    "en": "bed",
+    "pl": "łóżko",
+    "category": 3
+  },
+  {
+    "id": 117,
+    "en": "table",
+    "pl": "stół",
+    "category": 3
+  },
+  {
+    "id": 118,
+    "en": "sofa",
+    "pl": "kanapa",
+    "category": 3
+  },
+  {
+    "id": 119,
+    "en": "lamp",
+    "pl": "lampa",
+    "category": 3
+  },
+  {
+    "id": 120,
+    "en": "wardrobe",
+    "pl": "szafa",
+    "category": 3
+  },
+  {
+    "id": 121,
+    "en": "floor",
+    "pl": "podłoga",
+    "category": 3
+  },
+  {
+    "id": 122,
+    "en": "wall",
+    "pl": "ściana",
+    "category": 3
+  },
+  {
+    "id": 123,
+    "en": "picture",
+    "pl": "obraz",
+    "category": 3
+  },
+  {
+    "id": 124,
+    "en": "garage",
+    "pl": "garaż",
+    "category": 3
+  },
+  {
+    "id": 125,
+    "en": "hall",
+    "pl": "przedpokój",
+    "category": 3
+  },
+  {
+    "id": 126,
+    "en": "roof",
+    "pl": "dach",
+    "category": 3
+  },
+  {
+    "id": 127,
+    "en": "stairs",
+    "pl": "schody",
+    "category": 3
+  },
+  {
+    "id": 128,
+    "en": "mirror",
+    "pl": "lustro",
+    "category": 3
+  },
+  {
+    "id": 129,
+    "en": "shelf",
+    "pl": "półka",
+    "category": 3
+  },
+  {
+    "id": 130,
+    "en": "key",
+    "pl": "klucz",
+    "category": 3
+  },
+  {
+    "id": 131,
+    "en": "clock",
+    "pl": "zegar",
+    "category": 3
+  },
+  {
+    "id": 132,
+    "en": "carpet",
+    "pl": "dywan",
+    "category": 3
+  },
+  {
+    "id": 133,
+    "en": "plant",
+    "pl": "roślina",
+    "category": 3
+  },
+  {
+    "id": 134,
+    "en": "television",
+    "pl": "telewizor",
+    "category": 3
+  },
+  {
+    "id": 135,
+    "en": "fridge",
+    "pl": "lodówka",
+    "category": 3
+  },
+  {
+    "id": 136,
+    "en": "cooker",
+    "pl": "kuchenka",
+    "category": 3
+  },
+  {
+    "id": 137,
+    "en": "bath",
+    "pl": "wanna",
+    "category": 3
+  },
+  {
+    "id": 138,
+    "en": "shower",
+    "pl": "prysznic",
+    "category": 3
+  },
+  {
+    "id": 139,
+    "en": "armchair",
+    "pl": "fotel",
+    "category": 3
+  },
+  {
+    "id": 140,
+    "en": "garden gate",
+    "pl": "furtka",
+    "category": 3
+  },
+  {
+    "id": 141,
+    "en": "apple",
+    "pl": "jabłko",
+    "category": 4
+  },
+  {
+    "id": 142,
+    "en": "banana",
+    "pl": "banan",
+    "category": 4
+  },
+  {
+    "id": 143,
+    "en": "pear",
+    "pl": "gruszka",
+    "category": 4
+  },
+  {
+    "id": 144,
+    "en": "orange",
+    "pl": "pomarańcza",
+    "category": 4
+  },
+  {
+    "id": 145,
+    "en": "milk",
+    "pl": "mleko",
+    "category": 4
+  },
+  {
+    "id": 146,
+    "en": "water",
+    "pl": "woda",
+    "category": 4
+  },
+  {
+    "id": 147,
+    "en": "juice",
+    "pl": "sok",
+    "category": 4
+  },
+  {
+    "id": 148,
+    "en": "bread",
+    "pl": "chleb",
+    "category": 4
+  },
+  {
+    "id": 149,
+    "en": "butter",
+    "pl": "masło",
+    "category": 4
+  },
+  {
+    "id": 150,
+    "en": "cheese",
+    "pl": "ser",
+    "category": 4
+  },
+  {
+    "id": 151,
+    "en": "ham",
+    "pl": "szynka",
+    "category": 4
+  },
+  {
+    "id": 152,
+    "en": "egg",
+    "pl": "jajko",
+    "category": 4
+  },
+  {
+    "id": 153,
+    "en": "chicken",
+    "pl": "kurczak",
+    "category": 4
+  },
+  {
+    "id": 154,
+    "en": "fish",
+    "pl": "ryba",
+    "category": 4
+  },
+  {
+    "id": 155,
+    "en": "salad",
+    "pl": "sałatka",
+    "category": 4
+  },
+  {
+    "id": 156,
+    "en": "sandwich",
+    "pl": "kanapka",
+    "category": 4
+  },
+  {
+    "id": 157,
+    "en": "soup",
+    "pl": "zupa",
+    "category": 4
+  },
+  {
+    "id": 158,
+    "en": "pizza",
+    "pl": "pizza",
+    "category": 4
+  },
+  {
+    "id": 159,
+    "en": "cake",
+    "pl": "ciasto",
+    "category": 4
+  },
+  {
+    "id": 160,
+    "en": "ice cream",
+    "pl": "lody",
+    "category": 4
+  },
+  {
+    "id": 161,
+    "en": "carrot",
+    "pl": "marchewka",
+    "category": 4
+  },
+  {
+    "id": 162,
+    "en": "potato",
+    "pl": "ziemniak",
+    "category": 4
+  },
+  {
+    "id": 163,
+    "en": "tomato",
+    "pl": "pomidor",
+    "category": 4
+  },
+  {
+    "id": 164,
+    "en": "cucumber",
+    "pl": "ogórek",
+    "category": 4
+  },
+  {
+    "id": 165,
+    "en": "breakfast",
+    "pl": "śniadanie",
+    "category": 4
+  },
+  {
+    "id": 166,
+    "en": "lunch",
+    "pl": "obiad",
+    "category": 4
+  },
+  {
+    "id": 167,
+    "en": "dinner",
+    "pl": "kolacja",
+    "category": 4
+  },
+  {
+    "id": 168,
+    "en": "hungry",
+    "pl": "głodny",
+    "category": 4
+  },
+  {
+    "id": 169,
+    "en": "thirsty",
+    "pl": "spragniony",
+    "category": 4
+  },
+  {
+    "id": 170,
+    "en": "fruit",
+    "pl": "owoc",
+    "category": 4
+  },
+  {
+    "id": 171,
+    "en": "vegetable",
+    "pl": "warzywo",
+    "category": 4
+  },
+  {
+    "id": 172,
+    "en": "tea",
+    "pl": "herbata",
+    "category": 4
+  },
+  {
+    "id": 173,
+    "en": "coffee",
+    "pl": "kawa",
+    "category": 4
+  },
+  {
+    "id": 174,
+    "en": "chocolate",
+    "pl": "czekolada",
+    "category": 4
+  },
+  {
+    "id": 175,
+    "en": "sweets",
+    "pl": "słodycze",
+    "category": 4
+  },
+  {
+    "id": 176,
+    "en": "dog",
+    "pl": "pies",
+    "category": 5
+  },
+  {
+    "id": 177,
+    "en": "cat",
+    "pl": "kot",
+    "category": 5
+  },
+  {
+    "id": 178,
+    "en": "rabbit",
+    "pl": "królik",
+    "category": 5
+  },
+  {
+    "id": 179,
+    "en": "bird",
+    "pl": "ptak",
+    "category": 5
+  },
+  {
+    "id": 180,
+    "en": "fish",
+    "pl": "ryba",
+    "category": 5
+  },
+  {
+    "id": 181,
+    "en": "horse",
+    "pl": "koń",
+    "category": 5
+  },
+  {
+    "id": 182,
+    "en": "cow",
+    "pl": "krowa",
+    "category": 5
+  },
+  {
+    "id": 183,
+    "en": "sheep",
+    "pl": "owca",
+    "category": 5
+  },
+  {
+    "id": 184,
+    "en": "mouse",
+    "pl": "mysz",
+    "category": 5
+  },
+  {
+    "id": 185,
+    "en": "hamster",
+    "pl": "chomik",
+    "category": 5
+  },
+  {
+    "id": 186,
+    "en": "turtle",
+    "pl": "żółw",
+    "category": 5
+  },
+  {
+    "id": 187,
+    "en": "duck",
+    "pl": "kaczka",
+    "category": 5
+  },
+  {
+    "id": 188,
+    "en": "lion",
+    "pl": "lew",
+    "category": 5
+  },
+  {
+    "id": 189,
+    "en": "tiger",
+    "pl": "tygrys",
+    "category": 5
+  },
+  {
+    "id": 190,
+    "en": "bear",
+    "pl": "niedźwiedź",
+    "category": 5
+  },
+  {
+    "id": 191,
+    "en": "monkey",
+    "pl": "małpa",
+    "category": 5
+  },
+  {
+    "id": 192,
+    "en": "elephant",
+    "pl": "słoń",
+    "category": 5
+  },
+  {
+    "id": 193,
+    "en": "giraffe",
+    "pl": "żyrafa",
+    "category": 5
+  },
+  {
+    "id": 194,
+    "en": "zebra",
+    "pl": "zebra",
+    "category": 5
+  },
+  {
+    "id": 195,
+    "en": "snake",
+    "pl": "wąż",
+    "category": 5
+  },
+  {
+    "id": 196,
+    "en": "frog",
+    "pl": "żaba",
+    "category": 5
+  },
+  {
+    "id": 197,
+    "en": "spider",
+    "pl": "pająk",
+    "category": 5
+  },
+  {
+    "id": 198,
+    "en": "farm",
+    "pl": "farma",
+    "category": 5
+  },
+  {
+    "id": 199,
+    "en": "wild",
+    "pl": "dziki",
+    "category": 5
+  },
+  {
+    "id": 200,
+    "en": "animal",
+    "pl": "zwierzę",
+    "category": 5
+  },
+  {
+    "id": 201,
+    "en": "tail",
+    "pl": "ogon",
+    "category": 5
+  },
+  {
+    "id": 202,
+    "en": "leg",
+    "pl": "noga",
+    "category": 5
+  },
+  {
+    "id": 203,
+    "en": "wing",
+    "pl": "skrzydło",
+    "category": 5
+  },
+  {
+    "id": 204,
+    "en": "head",
+    "pl": "głowa",
+    "category": 5
+  },
+  {
+    "id": 205,
+    "en": "ear",
+    "pl": "ucho",
+    "category": 5
+  },
+  {
+    "id": 206,
+    "en": "eye",
+    "pl": "oko",
+    "category": 5
+  },
+  {
+    "id": 207,
+    "en": "nose",
+    "pl": "nos",
+    "category": 5
+  },
+  {
+    "id": 208,
+    "en": "mouth",
+    "pl": "usta",
+    "category": 5
+  },
+  {
+    "id": 209,
+    "en": "tooth",
+    "pl": "ząb",
+    "category": 5
+  },
+  {
+    "id": 210,
+    "en": "paw",
+    "pl": "łapa",
+    "category": 5
+  },
+  {
+    "id": 211,
+    "en": "T-shirt",
+    "pl": "koszulka",
+    "category": 6
+  },
+  {
+    "id": 212,
+    "en": "trousers",
+    "pl": "spodnie",
+    "category": 6
+  },
+  {
+    "id": 213,
+    "en": "shoes",
+    "pl": "buty",
+    "category": 6
+  },
+  {
+    "id": 214,
+    "en": "socks",
+    "pl": "skarpetki",
+    "category": 6
+  },
+  {
+    "id": 215,
+    "en": "jacket",
+    "pl": "kurtka",
+    "category": 6
+  },
+  {
+    "id": 216,
+    "en": "coat",
+    "pl": "płaszcz",
+    "category": 6
+  },
+  {
+    "id": 217,
+    "en": "hat",
+    "pl": "kapelusz",
+    "category": 6
+  },
+  {
+    "id": 218,
+    "en": "cap",
+    "pl": "czapka z daszkiem",
+    "category": 6
+  },
+  {
+    "id": 219,
+    "en": "dress",
+    "pl": "sukienka",
+    "category": 6
+  },
+  {
+    "id": 220,
+    "en": "skirt",
+    "pl": "spódnica",
+    "category": 6
+  },
+  {
+    "id": 221,
+    "en": "shirt",
+    "pl": "koszula",
+    "category": 6
+  },
+  {
+    "id": 222,
+    "en": "jumper",
+    "pl": "sweter",
+    "category": 6
+  },
+  {
+    "id": 223,
+    "en": "gloves",
+    "pl": "rękawiczki",
+    "category": 6
+  },
+  {
+    "id": 224,
+    "en": "scarf",
+    "pl": "szalik",
+    "category": 6
+  },
+  {
+    "id": 225,
+    "en": "boots",
+    "pl": "kozaki",
+    "category": 6
+  },
+  {
+    "id": 226,
+    "en": "trainers",
+    "pl": "buty sportowe",
+    "category": 6
+  },
+  {
+    "id": 227,
+    "en": "shorts",
+    "pl": "krótkie spodenki",
+    "category": 6
+  },
+  {
+    "id": 228,
+    "en": "jeans",
+    "pl": "dżinsy",
+    "category": 6
+  },
+  {
+    "id": 229,
+    "en": "belt",
+    "pl": "pasek",
+    "category": 6
+  },
+  {
+    "id": 230,
+    "en": "pocket",
+    "pl": "kieszeń",
+    "category": 6
+  },
+  {
+    "id": 231,
+    "en": "wear",
+    "pl": "nosić",
+    "category": 6
+  },
+  {
+    "id": 232,
+    "en": "put on",
+    "pl": "zakładać",
+    "category": 6
+  },
+  {
+    "id": 233,
+    "en": "take off",
+    "pl": "zdejmować",
+    "category": 6
+  },
+  {
+    "id": 234,
+    "en": "size",
+    "pl": "rozmiar",
+    "category": 6
+  },
+  {
+    "id": 235,
+    "en": "colour",
+    "pl": "kolor",
+    "category": 6
+  },
+  {
+    "id": 236,
+    "en": "red",
+    "pl": "czerwony",
+    "category": 6
+  },
+  {
+    "id": 237,
+    "en": "blue",
+    "pl": "niebieski",
+    "category": 6
+  },
+  {
+    "id": 238,
+    "en": "green",
+    "pl": "zielony",
+    "category": 6
+  },
+  {
+    "id": 239,
+    "en": "black",
+    "pl": "czarny",
+    "category": 6
+  },
+  {
+    "id": 240,
+    "en": "white",
+    "pl": "biały",
+    "category": 6
+  },
+  {
+    "id": 241,
+    "en": "yellow",
+    "pl": "żółty",
+    "category": 6
+  },
+  {
+    "id": 242,
+    "en": "pink",
+    "pl": "różowy",
+    "category": 6
+  },
+  {
+    "id": 243,
+    "en": "brown",
+    "pl": "brązowy",
+    "category": 6
+  },
+  {
+    "id": 244,
+    "en": "grey",
+    "pl": "szary",
+    "category": 6
+  },
+  {
+    "id": 245,
+    "en": "orange",
+    "pl": "pomarańczowy",
+    "category": 6
+  },
+  {
+    "id": 246,
+    "en": "play football",
+    "pl": "grać w piłkę nożną",
+    "category": 7
+  },
+  {
+    "id": 247,
+    "en": "play basketball",
+    "pl": "grać w koszykówkę",
+    "category": 7
+  },
+  {
+    "id": 248,
+    "en": "ride a bike",
+    "pl": "jeździć na rowerze",
+    "category": 7
+  },
+  {
+    "id": 249,
+    "en": "swim",
+    "pl": "pływać",
+    "category": 7
+  },
+  {
+    "id": 250,
+    "en": "run",
+    "pl": "biegać",
+    "category": 7
+  },
+  {
+    "id": 251,
+    "en": "dance",
+    "pl": "tańczyć",
+    "category": 7
+  },
+  {
+    "id": 252,
+    "en": "sing",
+    "pl": "śpiewać",
+    "category": 7
+  },
+  {
+    "id": 253,
+    "en": "draw",
+    "pl": "rysować",
+    "category": 7
+  },
+  {
+    "id": 254,
+    "en": "paint",
+    "pl": "malować",
+    "category": 7
+  },
+  {
+    "id": 255,
+    "en": "watch TV",
+    "pl": "oglądać telewizję",
+    "category": 7
+  },
+  {
+    "id": 256,
+    "en": "read books",
+    "pl": "czytać książki",
+    "category": 7
+  },
+  {
+    "id": 257,
+    "en": "play games",
+    "pl": "grać w gry",
+    "category": 7
+  },
+  {
+    "id": 258,
+    "en": "park",
+    "pl": "park",
+    "category": 7
+  },
+  {
+    "id": 259,
+    "en": "cinema",
+    "pl": "kino",
+    "category": 7
+  },
+  {
+    "id": 260,
+    "en": "hospital",
+    "pl": "szpital",
+    "category": 7
+  },
+  {
+    "id": 261,
+    "en": "shop",
+    "pl": "sklep",
+    "category": 7
+  },
+  {
+    "id": 262,
+    "en": "museum",
+    "pl": "muzeum",
+    "category": 7
+  },
+  {
+    "id": 263,
+    "en": "library",
+    "pl": "biblioteka",
+    "category": 7
+  },
+  {
+    "id": 264,
+    "en": "zoo",
+    "pl": "zoo",
+    "category": 7
+  },
+  {
+    "id": 265,
+    "en": "street",
+    "pl": "ulica",
+    "category": 7
+  },
+  {
+    "id": 266,
+    "en": "town",
+    "pl": "miasteczko",
+    "category": 7
+  },
+  {
+    "id": 267,
+    "en": "city",
+    "pl": "miasto",
+    "category": 7
+  },
+  {
+    "id": 268,
+    "en": "weather",
+    "pl": "pogoda",
+    "category": 7
+  },
+  {
+    "id": 269,
+    "en": "sunny",
+    "pl": "słoneczny",
+    "category": 7
+  },
+  {
+    "id": 270,
+    "en": "rainy",
+    "pl": "deszczowy",
+    "category": 7
+  },
+  {
+    "id": 271,
+    "en": "windy",
+    "pl": "wietrzny",
+    "category": 7
+  },
+  {
+    "id": 272,
+    "en": "cloudy",
+    "pl": "pochmurny",
+    "category": 7
+  },
+  {
+    "id": 273,
+    "en": "snowy",
+    "pl": "śnieżny",
+    "category": 7
+  },
+  {
+    "id": 274,
+    "en": "holiday",
+    "pl": "wakacje",
+    "category": 7
+  },
+  {
+    "id": 275,
+    "en": "play tennis",
+    "pl": "grać w tenisa",
+    "category": 7
+  },
+  {
+    "id": 276,
+    "en": "skateboard",
+    "pl": "jeździć na deskorolce",
+    "category": 7
+  },
+  {
+    "id": 277,
+    "en": "go hiking",
+    "pl": "chodzić na piesze wycieczki",
+    "category": 7
+  },
+  {
+    "id": 278,
+    "en": "camera",
+    "pl": "aparat fotograficzny",
+    "category": 7
+  },
+  {
+    "id": 279,
+    "en": "photo",
+    "pl": "zdjęcie",
+    "category": 7
+  },
+  {
+    "id": 280,
+    "en": "weekend",
+    "pl": "weekend",
+    "category": 7
+  }
+]
